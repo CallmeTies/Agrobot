@@ -1,0 +1,8 @@
+# depslib dependency file v1.0
+1768572835 source:c:\users\samvw\desktop\jaar1\sem1\programmeren1\codeblocksprj\motortest\fuse.c
+	<avr/io.h>
+
+1768595538 source:c:\users\samvw\desktop\jaar1\sem1\programmeren1\codeblocksprj\motortest\main.c
+	<avr/io.h>
+	<util/delay.h>
+

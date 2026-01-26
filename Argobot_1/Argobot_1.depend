@@ -1,0 +1,17 @@
+# depslib dependency file v1.0
+1768206569 source:c:\users\samvw\desktop\jaar1\sem1\programmeren1\codeblocksprj\argobot_1\fuse.c
+	<avr/io.h>
+
+1768474911 source:c:\users\samvw\desktop\jaar1\sem1\programmeren1\codeblocksprj\argobot_1\display.c
+	"display.h"
+	<avr/io.h>
+
+1768474911 c:\users\samvw\desktop\jaar1\sem1\programmeren1\codeblocksprj\argobot_1\display.h
+	<stdint.h>
+
+1768474564 source:c:\users\samvw\desktop\jaar1\sem1\programmeren1\codeblocksprj\argobot_1\main.c
+	<avr/io.h>
+	<avr/interrupt.h>
+	<stdint.h>
+	"display.h"
+
