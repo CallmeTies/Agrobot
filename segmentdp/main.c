@@ -33,7 +33,7 @@ void send_data(char data)
 
 void send_enable(void)
 {
-	send_data(0x9F);
+	send_data(0x9F); //conf van welk display aanstaat
 }
 
 void display(char data)
@@ -48,7 +48,8 @@ void display(char data)
 int main(void)
 {
 	init();
-	display(0x03);
+	display(0x03); //conf welke elementen op het display wat aanstaat branden
 
 	while (1);
 }
+
